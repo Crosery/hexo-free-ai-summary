@@ -1,0 +1,10 @@
+free_ai_summary:
+  enable: true
+  api_key: "ak_xxxxxxxxxxxxxxxxx"
+  base_url: "https://api.longcat.chat/openai/v1/chat/completions"
+  model: "LongCat-Flash-Lite"
+  field: description
+  posts_dir: source/_posts
+  limit: 50
+  force: false
+  two_paragraphs: true

@@ -1,0 +1,32 @@
+{
+  "name": "hexo-free-ai-summary",
+  "version": "0.1.0",
+  "description": "Generate AI summaries for Hexo posts automatically before hexo generate.",
+  "main": "index.js",
+  "keywords": [
+    "hexo",
+    "hexo-plugin",
+    "ai-summary",
+    "longcat",
+    "blog"
+  ],
+  "homepage": "https://github.com/Crosery/hexo-free-ai-summary",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Crosery/hexo-free-ai-summary.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Crosery/hexo-free-ai-summary/issues"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "README.md",
+    "LICENSE",
+    "example.config.yml"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
