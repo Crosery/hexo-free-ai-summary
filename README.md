@@ -1,5 +1,7 @@
 # hexo-free-ai-summary
 
+![hexo-free-ai-summary preview](./assets/preview-card.svg)
+
 一个会在 `hexo generate` 前自动为文章生成 AI 概要的 Hexo 插件。
 
 它适合这样的场景：
@@ -15,6 +17,7 @@
 - 支持强制重生成
 - 支持一段式导语或两段式导语
 - 兼容 OpenAI 风格 Chat Completions API
+- 已按 GitHub 安装方式做过最小 Hexo 项目验证：插件可安装、可加载、会在 `generate` 前触发
 
 ## 推荐模型 / API
 
