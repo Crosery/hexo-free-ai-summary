@@ -31,10 +31,18 @@
 
 ## 安装
 
+当前版本**优先使用 GitHub 安装**，因为仓库已开源，但还没有发布到 npm registry。
+
 在你的 Hexo 博客根目录执行：
 
 ```bash
-npm install hexo-free-ai-summary
+npm install git+https://github.com/Crosery/hexo-free-ai-summary.git
+```
+
+或者：
+
+```bash
+npm install Crosery/hexo-free-ai-summary
 ```
 
 如果你的环境里没有 Python 3，请先安装 Python 3。
